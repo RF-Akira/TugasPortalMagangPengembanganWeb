@@ -1,1 +1,1 @@
-# Rifki Was Here
+# Harus npm install terlebih dahulu
